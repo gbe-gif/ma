@@ -125,38 +125,51 @@ export default function WorldviewPage() {
             <h2 className="font-serif text-3xl uppercase tracking-wide text-brand-silver leading-tight mb-5 border-l-2 border-brand-olive pl-3">
               비토리오 디 오르시니
             </h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-              <div className="border-l-2 border-brand-olive pl-2.5">
-                <div className="text-[10px] text-brand-silver uppercase tracking-wider">Age</div>
-                <div className="text-[14px] font-bold">55세 남성</div>
+            <div className="flex flex-col md:flex-row gap-6 lg:gap-8">
+              <div className="w-full md:w-48 lg:w-56 shrink-0">
+                <div className="aspect-square w-full border border-brand-olive/30 overflow-hidden bg-[#141414]">
+                  <img 
+                    src="https://gbe88.uk/1/N/v.webp" 
+                    alt="비토리오 디 오르시니" 
+                    className="w-full h-full object-cover opacity-90 transition-transform duration-500 hover:scale-105 hover:opacity-100" 
+                  />
+                </div>
               </div>
-              <div className="border-l-2 border-brand-olive pl-2.5">
-                <div className="text-[10px] text-brand-silver uppercase tracking-wider">Role</div>
-                <div className="text-[14px] font-bold">보좌관 / 경호실장</div>
+              <div className="flex-1">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                  <div className="border-l-2 border-brand-olive pl-2.5">
+                    <div className="text-[10px] text-brand-silver uppercase tracking-wider">Age</div>
+                    <div className="text-[14px] font-bold">55세 남성</div>
+                  </div>
+                  <div className="border-l-2 border-brand-olive pl-2.5">
+                    <div className="text-[10px] text-brand-silver uppercase tracking-wider">Role</div>
+                    <div className="text-[14px] font-bold">보좌관 / 경호실장</div>
+                  </div>
+                </div>
+                <ul className="space-y-2 text-[14px] leading-[1.6] text-brand-silver/90 break-keep">
+                  <li className="flex gap-3 items-start">
+                    <span className="text-brand-olive text-[11px] font-bold uppercase mt-1">-</span>
+                    <span><strong className="text-brand-silver font-bold mr-1.5 uppercase text-[11px] tracking-wider">외형:</strong> 190cm를 훌쩍 넘는 거대한 근육질 체구의 소유자. 군데군데 새치가 섞인 짧은 붉은 머리와 서늘한 벽안을 지님</span>
+                  </li>
+                  <li className="flex gap-3 items-start">
+                    <span className="text-brand-olive text-[11px] font-bold uppercase mt-1">-</span>
+                    <span><strong className="text-brand-silver font-bold mr-1.5 uppercase text-[11px] tracking-wider">특징:</strong> 평생을 전장에서 구른 '인간 병기'이자, 사태의 본질을 꿰뚫어 보는 깊은 혜안을 가짐</span>
+                  </li>
+                  <li className="flex gap-3 items-start">
+                    <span className="text-brand-olive text-[11px] font-bold uppercase mt-1">-</span>
+                    <span><strong className="text-brand-silver font-bold mr-1.5 uppercase text-[11px] tracking-wider">과거:</strong> 2007년 발생한 끔찍한 테러 사건으로 아내와 사별한 아픈 상처를 품고 있음</span>
+                  </li>
+                  <li className="flex gap-3 items-start">
+                    <span className="text-brand-olive text-[11px] font-bold uppercase mt-1">-</span>
+                    <span><strong className="text-brand-silver font-bold mr-1.5 uppercase text-[11px] tracking-wider">성향:</strong> 공적인 업무 수행 중에는 입이 무겁고 냉철하지만, 사적인 자리에선 호탕하고 쾌활한 성격으로 돌변함</span>
+                  </li>
+                  <li className="flex gap-3 items-start">
+                    <span className="text-brand-olive text-[11px] font-bold uppercase mt-1">-</span>
+                    <span><strong className="text-brand-silver font-bold mr-1.5 uppercase text-[11px] tracking-wider">관계:</strong> 비페라노의 가주인 체칠리오와는 단둘이 있을 때 격의 없이 형 동생 하는 끈끈한 사이</span>
+                  </li>
+                </ul>
               </div>
             </div>
-            <ul className="space-y-2 text-[14px] leading-[1.6] text-brand-silver/90 break-keep">
-              <li className="flex gap-3 items-start">
-                <span className="text-brand-olive text-[11px] font-bold uppercase mt-1">-</span>
-                <span><strong className="text-brand-silver font-bold mr-1.5 uppercase text-[11px] tracking-wider">외형:</strong> 190cm를 훌쩍 넘는 거대한 근육질 체구의 소유자. 군데군데 새치가 섞인 짧은 붉은 머리와 서늘한 벽안을 지님</span>
-              </li>
-              <li className="flex gap-3 items-start">
-                <span className="text-brand-olive text-[11px] font-bold uppercase mt-1">-</span>
-                <span><strong className="text-brand-silver font-bold mr-1.5 uppercase text-[11px] tracking-wider">특징:</strong> 평생을 전장에서 구른 '인간 병기'이자, 사태의 본질을 꿰뚫어 보는 깊은 혜안을 가짐</span>
-              </li>
-              <li className="flex gap-3 items-start">
-                <span className="text-brand-olive text-[11px] font-bold uppercase mt-1">-</span>
-                <span><strong className="text-brand-silver font-bold mr-1.5 uppercase text-[11px] tracking-wider">과거:</strong> 2007년 발생한 끔찍한 테러 사건으로 아내와 사별한 아픈 상처를 품고 있음</span>
-              </li>
-              <li className="flex gap-3 items-start">
-                <span className="text-brand-olive text-[11px] font-bold uppercase mt-1">-</span>
-                <span><strong className="text-brand-silver font-bold mr-1.5 uppercase text-[11px] tracking-wider">성향:</strong> 공적인 업무 수행 중에는 입이 무겁고 냉철하지만, 사적인 자리에선 호탕하고 쾌활한 성격으로 돌변함</span>
-              </li>
-              <li className="flex gap-3 items-start">
-                <span className="text-brand-olive text-[11px] font-bold uppercase mt-1">-</span>
-                <span><strong className="text-brand-silver font-bold mr-1.5 uppercase text-[11px] tracking-wider">관계:</strong> 비페라노의 가주인 체칠리오와는 단둘이 있을 때 격의 없이 형 동생 하는 끈끈한 사이</span>
-              </li>
-            </ul>
           </section>
         </FadeIn>
 
