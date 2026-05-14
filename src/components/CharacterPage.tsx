@@ -240,6 +240,36 @@ export default function CharacterPage({ characterId }: { characterId: number }) 
             </section>
           </FadeIn>
         ))}
+
+        {/* Gallery Section */}
+        <FadeIn delay={character.sections.length * 0.1 + 0.1}>
+          <section className="mb-8">
+            <div className="mb-6 border-b pb-2 border-brand-silver/10 flex items-center gap-2">
+              <span className="text-[16px] opacity-80">🖼️</span>
+              <span className="text-[12px] font-bold text-brand-wine uppercase tracking-widest text-brand-red">
+                Gallery
+              </span>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {Array.from({ length: 19 }, (_, i) => i + 1).map((idx) => {
+                const prefixIdMap: Record<number, string> = { 1: 'C', 2: 'L', 3: 'I' };
+                const prefix = prefixIdMap[character.id] || 'C';
+                const imageUrl = `https://gbe88.uk/N/${prefix}_${idx}.webp`;
+                
+                return (
+                  <div key={idx} className="w-full aspect-[3/2] overflow-hidden bg-brand-bg/50 relative border border-brand-silver/5">
+                    <img
+                      src={imageUrl}
+                      alt={`${character.name} Gallery ${idx}`}
+                      loading="lazy"
+                      className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                    />
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        </FadeIn>
       </div>
     </div>
   );
